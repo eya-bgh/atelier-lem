@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+  width: fit-content;
+}
+
+
+
+@keyframes scroll {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+/* Style pour les liens de la navbar */
+.nav-link {
+  /* 👇 Remplacez 'Votre-Police-Ici' par celle trouvée dans l'inspecteur */
+  font-family: 'Votre-Police-Ici', sans-serif;
+  font-weight: 500; /* ou la valeur trouvée (normal, 500, 600, bold) */
+  letter-spacing: 0.05em; /* Pour un espacement élégant comme sur les logos */
+  text-transform: uppercase; /* Très courant pour les logos et menus */
+  font-size: 0.9rem; /* Ajustez la taille */
+}
+
+/* Optionnel : si le logo utilise une police avec empattement (serif) */
+.logo-text {
+  font-family: 'Votre-Police-Logo', serif;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out;
+}
+
+.animate-scroll {
+  animation: scroll 1.5s infinite;
+}
+body {
+  padding-top: 0;
+}
+
+/* Pour le contenu sous la navbar fixe */
+main {
+  padding-top: 0;
+}
+
+/* Pour limiter le texte à 2 lignes */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
